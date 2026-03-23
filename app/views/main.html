@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Sistema de Facturación</title>
+
+    <meta charset="UTF-8">
+
+    <link rel="stylesheet" href="/public/css/bootstrap.min.css">
+    <link rel="stylesheet" href="/public/css/estilos.css">
+
+</head>
+
+<body>
+
+    <nav class="navbar navbar-dark bg-dark navbar-expand-lg">
+        <div class="container-fluid">
+
+            <a class="navbar-brand" href="@{Application.index()}">
+                Sistema Facturación
+            </a>
+
+            <!-- BOTÓN HAMBURGUESA -->
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarContenido">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <!-- CONTENIDO COLAPSABLE -->
+            <div class="collapse navbar-collapse" id="navbarContenido">
+
+                <ul class="navbar-nav ms-auto">
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="@{Clientes.lista()}">Clientes</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="@{Productos.lista()}">Productos</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="@{Facturas.lista()}">Facturas</a>
+                    </li>
+
+                </ul>
+
+            </div>
+
+        </div>
+    </nav>
+
+
+    <div class="container mt-4">
+
+        #{doLayout /}
+
+    </div>
+
+    <script src="/public/js/jquery.min.js"></script>
+    <script src="/public/js/bootstrap.bundle.min.js"></script>
+    <script src="/public/js/clientes.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,164 @@
+#{extends 'main.html' /}
+#{set title:'Dashboard' /}
+
+<h2 class="mb-4">Dashboard</h2>
+
+<!-- TARJETAS -->
+<div class="row">
+
+    <div class="col-md-3">
+        <div class="card shadow-sm border-0 mb-3">
+            <div class="card-body">
+                <h6 class="text-muted">Clientes</h6>
+                <h3>25</h3>
+                <small class="text-success">+5 este mes</small>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-md-3">
+        <div class="card shadow-sm border-0 mb-3">
+            <div class="card-body">
+                <h6 class="text-muted">Productos</h6>
+                <h3>40</h3>
+                <small class="text-success">+10 nuevos</small>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-md-3">
+        <div class="card shadow-sm border-0 mb-3">
+            <div class="card-body">
+                <h6 class="text-muted">Facturas</h6>
+                <h3>15</h3>
+                <small class="text-warning">3 pendientes</small>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-md-3">
+        <div class="card shadow-sm border-0 mb-3">
+            <div class="card-body">
+                <h6 class="text-muted">Ventas</h6>
+                <h3>$12,500</h3>
+                <small class="text-danger">-2% vs mes pasado</small>
+            </div>
+        </div>
+    </div>
+
+</div>
+
+
+<!-- GRAFICA + ACTIVIDAD -->
+<div class="row">
+
+    <!-- Gráfica (simulada) -->
+    <div class="col-md-8">
+        <div class="card shadow-sm mb-4">
+            <div class="card-body">
+                <h5>Ventas del mes</h5>
+
+                <div id="grafica"
+                    style="height: 250px; background: #f8f9fa; display:flex; align-items:center; justify-content:center;">
+                    <span class="text-muted">Aquí irá una gráfica</span>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <!-- Actividad -->
+    <div class="col-md-4">
+        <div class="card shadow-sm mb-4">
+            <div class="card-body">
+                <h5 class="mb-3">Actividad reciente</h5>
+
+                <ul class="list-group list-group-flush">
+
+                    <li class="list-group-item d-flex align-items-center">
+                        <span class="badge bg-success me-3">✔</span>
+                        <div>
+                            <strong>Factura creada</strong><br>
+                            <small class="text-muted">Hace 2 minutos</small>
+                        </div>
+                    </li>
+
+                    <li class="list-group-item d-flex align-items-center">
+                        <span class="badge bg-primary me-3">👤</span>
+                        <div>
+                            <strong>Nuevo cliente</strong><br>
+                            <small class="text-muted">Hace 10 minutos</small>
+                        </div>
+                    </li>
+
+                    <li class="list-group-item d-flex align-items-center">
+                        <span class="badge bg-warning me-3">📦</span>
+                        <div>
+                            <strong>Producto actualizado</strong><br>
+                            <small class="text-muted">Hace 1 hora</small>
+                        </div>
+                    </li>
+
+                    <li class="list-group-item d-flex align-items-center">
+                        <span class="badge bg-danger me-3">$</span>
+                        <div>
+                            <strong>Pago recibido</strong><br>
+                            <small class="text-muted">Hace 3 horas</small>
+                        </div>
+                    </li>
+
+                </ul>
+
+            </div>
+        </div>
+    </div>
+
+</div>
+
+
+<!-- ÚLTIMAS FACTURAS -->
+<div class="card shadow-sm">
+    <div class="card-body">
+
+        <h5>Últimas facturas</h5>
+
+        <table class="table table-hover mt-3">
+
+            <thead>
+                <tr>
+                    <th>#</th>
+                    <th>Cliente</th>
+                    <th>Fecha</th>
+                    <th>Total</th>
+                </tr>
+            </thead>
+
+            <tbody>
+
+                <tr>
+                    <td>1</td>
+                    <td>Juan Pérez</td>
+                    <td>2026-03-17</td>
+                    <td>$1,200</td>
+                </tr>
+
+                <tr>
+                    <td>2</td>
+                    <td>Maria Lopez</td>
+                    <td>2026-03-16</td>
+                    <td>$850</td>
+                </tr>
+
+                <tr>
+                    <td>3</td>
+                    <td>Carlos Ruiz</td>
+                    <td>2026-03-15</td>
+                    <td>$2,100</td>
+                </tr>
+
+            </tbody>
+
+        </table>
+
+    </div>
+</div>
